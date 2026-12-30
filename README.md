@@ -1,25 +1,4 @@
-# 中野暁登 / Akito Nakano
-
-## 所属 / Affiliation
-
-- 筑波大学 人間総合科学学術院 情報学学位プログラム / Master's Program in Informatics, University of Tsukuba  
-  [知識獲得システム研究室（KASYS）](https://kasys.slis.tsukuba.ac.jp/) / [Knowledge Aquisition SYStem Laboratory (KASYS)](https://kasys.slis.tsukuba.ac.jp/en/)
-  
-
-## 研究 / Research
-
-- パーソナライズ検索 / Personalized search
-- Agentic Search
-
-## 業務 / Work
-
-- [Panda株式会社 / Panda Inc.](https://pd-panda.com/)：機械学習エンジニア（業務委託） / Machine Learning Engineer (Contractor)
-
-## 技術 / Skills
-
 <img alt="my skills" src="https://skillicons.dev/icons?i=py,fastapi,flask,go,ts,vue,react,nextjs,tailwind,docker,nginx" />
-
-## GitHub Stats
 
 <p align="left">
   <img alt="Top Langs" height="150px" src="https://my-github-stats-rust.vercel.app/api/top-langs/?username=nakano1122&layout=compact&show_icons=true&theme=default&count_private=true" />
